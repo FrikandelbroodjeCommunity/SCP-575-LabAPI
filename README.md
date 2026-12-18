@@ -1,5 +1,5 @@
 [![GitHub release](https://flat.badgen.net/github/release/FrikandelbroodjeCommunity/SCP-575-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/SCP-575-LabAPI/releases/latest)
-[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v1.1.3)](https://github.com/northwood-studios/LabAPI)
+[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v2.0.0)](https://github.com/northwood-studios/LabAPI)
 [![Original](https://flat.badgen.net/static/Original/SrLicht?icon=github)](https://github.com/SrLicht/SCP-575)
 [![License](https://flat.badgen.net/github/license/FrikandelbroodjeCommunity/SCP-575-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/SCP-575-LabAPI/blob/master/LICENSE)
 
@@ -19,8 +19,7 @@ SCP-575 will disappear, for now.
 > [!IMPORTANT]
 > **Required dependencies:**
 > - [FrikanUtils](https://github.com/FrikandelbroodjeCommunity/FrikanUtils/blob/master/FrikanUtils/README.md)
-> - [FrikanUtils-Audio](https://github.com/FrikandelbroodjeCommunity/FrikanUtils/blob/master/FrikanUtils-Audio/README.md)
-> - [NVorbis](https://github.com/NVorbis/NVorbis/releases/tag/v0.10.5) (Place in the dependencies folder `LabAPI/dependencies/{port/global}`)
+> - [NVorbis](https://github.com/NVorbis/NVorbis/releases/tag/v0.10.5) (Optional, without it no audio will play. Place in the dependencies folder `LabAPI/dependencies/{port/global}`)
 
 Install the dependencies listed above, and place
 the [latest release](https://github.com/gamendegamer321/CameraSystem-LabAPI/releases/latest) in the LabAPI plugin

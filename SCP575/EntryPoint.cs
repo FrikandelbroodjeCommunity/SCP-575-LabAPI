@@ -1,4 +1,5 @@
 ﻿using System;
+using FrikanUtils.Modules;
 using LabApi.Features;
 using LabApi.Loader.Features.Plugins;
 using UnityEngine;
@@ -18,12 +19,14 @@ public class EntryPoint : Plugin<Config>
     public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
 
     public static EntryPoint Instance { get; private set; }
+    public static bool AudioEnabled { get; private set; }
 
     public static LightsComponent Component { get; private set; }
 
     public override void Enable()
     {
         Instance = this;
+        AudioEnabled = ModuleManager.ModuleEnabled(AvailableModules.Audio);
 
         if (Config.Scp575.UseLightPoints)
         {

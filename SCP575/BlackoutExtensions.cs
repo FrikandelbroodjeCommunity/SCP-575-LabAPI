@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using CustomPlayerEffects;
-using FrikanUtils.Audio;
+using FrikanUtils.Modules.Audio.Players;
 using FrikanUtils.Npc;
 using FrikanUtils.Npc.Enums;
 using FrikanUtils.Npc.Following;
@@ -171,7 +171,7 @@ public static class BlackoutExtensions
             });
 
             // Try to start the audio
-            if (!Config.Scp575.PlaySounds || Config.AudioFiles.IsEmpty())
+            if (!Config.Scp575.PlaySounds || Config.AudioFiles.IsEmpty() || !EntryPoint.AudioEnabled)
             {
                 return;
             }
